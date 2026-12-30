@@ -1,0 +1,4 @@
+# Current published guide source snapshot (local review only)
+
+This isolated source projection contains the exact restored public runtime handler and localhost catalog store, the current verified public guide corpus (679 raw guides, 677 region-eligible), and the 465 digest-addressed original illustrations. It is not a deployment or release branch. Existing legacy deployment scripts and native client are unchanged and have not been qualified against this source projection. Do not deploy or replace the live catalog from this branch. Existing historical source-review metadata remains historical.
+Only 12 historical internal creator strings have been neutralized to original project attribution; the manifest is not byte-identical to current public manifest. Never publish under its present immutable revision. A separate review and new publication revision would be required.
